@@ -78,6 +78,7 @@ td.n { font-family: var(--mono); }
 .explain .big { font: 600 22px/1.15 var(--body); font-variant-numeric: tabular-nums; }
 .explain .big span { color: var(--muted); font-weight: 500; font-size: 14px; }
 footer { border-top: 1px solid var(--line); padding-top: 16px; color: var(--muted); font-size: 12.5px; display: grid; gap: 6px; }
+footer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 code { font-family: var(--mono); font-size: .92em; }
 @media (max-width: 520px) { .wrap { padding-inline: 16px; padding-block: 26px 44px; } }
 </style>
@@ -147,6 +148,7 @@ code { font-family: var(--mono); font-size: .92em; }
 <footer>
   <div>Measurements: lossless HDMI tunnel captures (12-bit IPT 4:2:2) of the P7 FEL 12-bit gray test (60 bars one 12-bit code apart, at ~30 nits and ~0.06 nits). Error = spread of the bar values around the exact value after removing a constant offset (an ideal 12-bit output has 0.29). For gray, the exact value is I = (VDR12/4096 − 0.0625) × 1.1687 × 4095.</div>
   <div>Visibility threshold: Barten's simplified contrast-sensitivity model (40° field). Gradient rows use the peak sensitivity: 0.152 % modulation at 30 nits and 0.633 % at 0.06 nits, i.e. a step of 0.304 % / 1.27 % in brightness. Grain rows use the sensitivity at the dither's spatial frequency for a 65″ 4K screen (116 px/degree at 2.5 m, 70 px/degree at 1.5 m), at half the pixel Nyquist frequency, the conservative end.</div>
+  <div>HDMI captures: <a href="https://www.youtube.com/@dmdreview">DMDreview</a>. RPU of the test files derived from a sample by <a href="https://github.com/R3S3t9999">R3S3t9999</a>. Page and test files: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, djnice – <a href="https://github.com/djnice/fel12bit">github.com/djnice/fel12bit</a>; code: MIT.</div>
 </footer>
 </div>
 
